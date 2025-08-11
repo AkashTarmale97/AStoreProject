@@ -1,7 +1,7 @@
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { CategoryService } from '../Services/category.service';
+import { CategoryService } from '../../Services/category.service';
 
 @Component({
   selector: 'app-sidenavigation',

@@ -5,287 +5,328 @@
             "productUrl": "/assets/images/jacket.jpg",
             "productName": "Jacket",
             "productPrice": "800",
-            "category": "fashion"
+            "category": "fashion",
+            "rating": 4
         },
         {
             "id": 2,
             "productUrl": "/assets/images/shoes.jpg",
             "productName": "Shoes",
             "productPrice": "1200",
-            "category": "sports"
+            "category": "sports",
+            "rating": 5
         },
         {
             "id": 3,
             "productUrl": "/assets/images/apple.jpg",
             "productName": "Apple",
             "productPrice": "250",
-            "category": "food"
+            "category": "food",
+            "rating": 4.3
         },
         {
             "id": 4,
             "productUrl": "/assets/images/redmi.jpg",
             "productName": "Redmi",
             "productPrice": "25,000",
-            "category": "mobiles"
+            "category": "mobiles",
+            "rating": 4.5
         },
         {
             "id": 5,
             "productUrl": "/assets/images/mi.jpg",
             "productName": "MI",
             "productPrice": "20,000",
-            "category": "mobiles"
+            "category": "mobiles",
+            "rating": 3.8
         },
         {
             "id": 6,
             "productUrl": "/assets/images/samsung.jpg",
             "productName": "Samsung",
             "productPrice": "29,000",
-            "category": "mobiles"
+            "category": "mobiles",
+            "rating": 4.9
         },
         {
             "id": 7,
             "productUrl": "/assets/images/iphone.jpg",
             "productName": "Iphone",
             "productPrice": "39,000",
-            "category": "mobiles"
+            "category": "mobiles",
+            "rating": 4.7
         },
         {
             "id": 8,
             "productUrl": "/assets/images/grapes.jpg",
             "productName": "grapes",
             "productPrice": "100",
-            "category": "food"
+            "category": "food",
+            "rating": 4.1
         },
         {
             "id": 9,
             "productUrl": "/assets/images/banana.jpg",
             "productName": "Banana",
             "productPrice": "50",
-            "category": "food"
+            "category": "food",
+            "rating": 3.9
         },
         {
             "id": 10,
             "productUrl": "/assets/images/jogger.jpg",
             "productName": "Jogger Pant",
             "productPrice": "600",
-            "category": "fashion"
+            "category": "fashion",
+            "rating": 4.2
         },
         {
             "id": 11,
             "productUrl": "/assets/images/shirt.jpg",
             "productName": "Shirt",
             "productPrice": "500",
-            "category": "fashion"
+            "category": "fashion",
+            "rating": 3.7
         },
         {
             "id": 12,
             "productUrl": "/assets/images/washing-machine.jpg",
             "productName": "Washing Machine",
             "productPrice": "12,500",
-            "category": "appliances"
+            "category": "appliances",
+            "rating": 4.6
         },
         {
             "id": 13,
             "productUrl": "/assets/images/mixer.jpg",
             "productName": "Mixer",
             "productPrice": "1,500",
-            "category": "appliances"
+            "category": "appliances",
+            "rating": 4.4
         },
         {
             "id": 14,
             "productUrl": "/assets/images/tv.jpg",
             "productName": "TV",
             "productPrice": "22,500",
-            "category": "appliances"
+            "category": "appliances",
+            "rating": 4.8
         },
         {
             "id": 15,
             "productUrl": "/assets/images/dawn.jpg",
             "productName": "Dawn",
             "productPrice": "120",
-            "category": "grocery"
+            "category": "grocery",
+            "rating": 3.6
         },
         {
             "id": 16,
             "productUrl": "/assets/images/dettol.jpg",
             "productName": "Dettol",
             "productPrice": "150",
-            "category": "grocery"
+            "category": "grocery",
+            "rating": 4.0
         },
         {
             "id": 17,
             "productUrl": "/assets/images/first-crop.jpg",
             "productName": "First Crop",
             "productPrice": "20",
-            "category": "grocery"
+            "category": "grocery",
+            "rating": 3.5
         },
         {
             "id": 18,
             "productUrl": "/assets/images/fortune-oil.jpg",
             "productName": "Fortune Oil",
             "productPrice": "145",
-            "category": "grocery"
+            "category": "grocery",
+            "rating": 4.3
         },
         {
             "id": 19,
             "productUrl": "/assets/images/kurkure.jpg",
             "productName": "Kurkure",
             "productPrice": "10",
-            "category": "grocery"
+            "category": "grocery",
+            "rating": 3.8
         },
         {
             "id": 20,
             "productUrl": "/assets/images/maggi.jpg",
             "productName": "Maggi",
             "productPrice": "10",
-            "category": "grocery"
+            "category": "grocery",
+            "rating": 4.1
         },
         {
             "id": 21,
             "productUrl": "/assets/images/mega-pack.jpg",
             "productName": "Mega Pack",
             "productPrice": "50",
-            "category": "grocery"
+            "category": "grocery",
+            "rating": 3.9
         },
         {
             "id": 22,
             "productUrl": "/assets/images/tata-salt.jpg",
             "productName": "Tata Salt",
             "productPrice": "20",
-            "category": "grocery"
+            "category": "grocery",
+            "rating": 4.2
         },
         {
             "id": 23,
             "productUrl": "/assets/images/hp-printers.jpg",
             "productName": "HP Printer",
             "productPrice": "8000",
-            "category": "electronics"
+            "category": "electronics",
+            "rating": 4.7
         },
         {
-            "id": 23,
+            "id": 41,
             "productUrl": "/assets/images/prestige-breakfast-set.jpg",
             "productName": "Prestige Breakfast Set",
             "productPrice": "2800",
-            "category": "electronics"
+            "category": "electronics",
+            "rating": 4.5
         },
         {
             "id": 24,
             "productUrl": "/assets/images/sarter-panel.jpg",
             "productName": "Starter Panel",
             "productPrice": "3300",
-            "category": "electronics"
+            "category": "electronics",
+            "rating": 4.0
         },
         {
             "id": 25,
             "productUrl": "/assets/images/sony-camera.jpg",
             "productName": "Sony Camera",
             "productPrice": "34,000",
-            "category": "electronics"
+            "category": "electronics",
+            "rating": 4.9
         },
         {
             "id": 26,
             "productUrl": "/assets/images/foldable-mobile-stand.jpg",
             "productName": "Foldable Mobile Stand",
             "productPrice": "450",
-            "category": "smart gadgets"
+            "category": "smart gadgets",
+            "rating": 3.7
         },
         {
             "id": 27,
             "productUrl": "/assets/images/hive-view-pr.jpg",
             "productName": "Hive View PR",
             "productPrice": "4499",
-            "category": "smart gadgets"
+            "category": "smart gadgets",
+            "rating": 4.4
         },
         {
             "id": 28,
             "productUrl": "/assets/images/security-camera.jpg",
             "productName": "Security Camera",
             "productPrice": "3999",
-            "category": "smart gadgets"
+            "category": "smart gadgets",
+            "rating": 4.2
         },
         {
             "id": 29,
             "productUrl": "/assets/images/smart-plug.jpg",
             "productName": "Smart Plug",
             "productPrice": "999",
-            "category": "smart gadgets"
+            "category": "smart gadgets",
+            "rating": 4.1
         },
         {
             "id": 30,
             "productUrl": "/assets/images/wall-mirror-store.jpg",
             "productName": "Wall Mirror Store",
             "productPrice": "1999",
-            "category": "smart gadgets"
+            "category": "smart gadgets",
+            "rating": 3.8
         },
         {
             "id": 31,
             "productUrl": "/assets/images/bed.jpg",
             "productName": "Bed",
             "productPrice": "7599",
-            "category": "home"
+            "category": "home",
+            "rating": 4.6
         },
         {
             "id": 32,
             "productUrl": "/assets/images/sofa-set.jpg",
             "productName": "Sofa Set",
             "productPrice": "9000",
-            "category": "home"
+            "category": "home",
+            "rating": 4.3
         },
         {
             "id": 33,
             "productUrl": "/assets/images/study-table.jpg",
             "productName": "Study Table",
             "productPrice": "3500",
-            "category": "home"
+            "category": "home",
+            "rating": 4.1
         },
         {
             "id": 34,
             "productUrl": "/assets/images/white-ceramic-vase.jpg",
             "productName": "White Ceramic Vase",
             "productPrice": "2500",
-            "category": "home"
+            "category": "home",
+            "rating": 4.0
         },
         {
             "id": 35,
             "productUrl": "/assets/images/electric-board.jpg",
             "productName": "Electric Board",
             "productPrice": "799",
-            "category": "home"
+            "category": "home",
+            "rating": 3.9
         },
         {
             "id": 36,
             "productUrl": "/assets/images/badminton-racket.jpg",
             "productName": "Badminton Racket",
             "productPrice": "399",
-            "category": "sports hub"
+            "category": "sports hub",
+            "rating": 4.4
         },
         {
             "id": 37,
             "productUrl": "/assets/images/ball.jpg",
             "productName": "Ball",
             "productPrice": "700",
-            "category": "sports hub"
+            "category": "sports hub",
+            "rating": 4.1
         },
         {
             "id": 38,
             "productUrl": "/assets/images/carrom-board.jpg",
             "productName": "Carrom Board",
             "productPrice": "1000",
-            "category": "sports hub"
+            "category": "sports hub",
+            "rating": 4.0
         },
         {
             "id": 39,
             "productUrl": "/assets/images/dsc-bat.jpg",
             "productName": "DSC Cricket Bat",
             "productPrice": "1700",
-            "category": "sports hub"
+            "category": "sports hub",
+            "rating": 4.5
         },
         {
             "id": 40,
             "productUrl": "/assets/images/football.jpg",
             "productName": "Football",
             "productPrice": "1300",
-            "category": "sports hub"
+            "category": "sports hub",
+            "rating": 4.2
         }
     ]
 }
