@@ -1,0 +1,27 @@
+<div class="header bg-dark text-white">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            <!-- Brand -->
+            <div class="col-md-3 brand">
+                <h1 class="m-0">aStore</h1>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-div col-md-6 d-flex align-items-center">
+                <input type="text" class="form-control search-box" [placeholder]="currentPlaceholder" />
+                <button type="button" class="btn search-button" (click)="performSearch()"><i
+                        class="fas fa-search"></i></button>
+            </div>
+            <div class="login-container p-0">
+                <i class="fas fa-user-circle fa-2x user-icon"></i>
+                <h5><a class="loginLink" routerLink="/login">Login</a></h5> / <h5><a class="registerLink" routerLink="/register">Register</a></h5>
+            </div>
+            <div class="cart-wishlist">
+                 <i class="fas fa-heart fa-lg wishlist-icon" title="Wishlist"></i>
+            </div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart fa-lg cart-icon"></i>
+            </div>
+        </div>
+    </div>
+</div>

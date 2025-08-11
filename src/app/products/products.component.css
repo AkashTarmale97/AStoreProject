@@ -1,0 +1,34 @@
+.product-container{
+    display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); /* Responsive grid */
+  gap: 20px; /* Space between items */
+  padding: 20px;
+}
+.product{
+    background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+p{
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.filter-actions {
+    align-items: center;
+    text-align: center;
+}
+button.btn.resetCategory.btn-secondary {
+    background-color: black;
+    padding: 0.5rem 1rem;
+}

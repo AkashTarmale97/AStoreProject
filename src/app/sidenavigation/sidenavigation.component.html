@@ -1,0 +1,20 @@
+<!-- Category Button -->
+<div class="category-button-div">
+  <button class="btn btn-dark" (click)="toggleSidebar()">
+    <i class="fas fa-folder-open"></i> Category
+  </button>
+</div>
+
+<!-- Sidebar -->
+<div class="sidebar" [class.open]="isSidebarOpen">
+  <div class="sidebar-header">
+    <h4 style="font-family: Georgia, 'Times New Roman', Times, serif;">Categories</h4>
+    <button class="btn btn-sm btn-light" (click)="toggleSidebar()">✖</button>
+  </div>
+  <ul class="list-unstyled" *ngFor="let item of categories;">
+    <li (click)="selectCategory(item)">{{item}}</li>
+  </ul>
+</div>
+
+<!-- Overlay -->
+<div class="overlay" [class.show]="isSidebarOpen" (click)="toggleSidebar()"></div>
