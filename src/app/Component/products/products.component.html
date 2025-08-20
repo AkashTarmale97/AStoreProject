@@ -1,6 +1,6 @@
 <div class="product-container">
   <div class="product" *ngFor="let item of filteredProducts">
-    <img src="{{item.productUrl}}" alt="{{item.productName}}">
+    <img [src]="item.product_img" alt="{{item.productName}}">
     <p>{{item.productName}}</p>
     <p>Rs {{item.productPrice}}</p>
     <div class="rating">

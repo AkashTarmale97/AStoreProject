@@ -12,7 +12,7 @@
     <button class="btn btn-sm btn-light" (click)="toggleSidebar()">✖</button>
   </div>
   <ul class="list-unstyled" *ngFor="let item of categories;">
-    <li (click)="selectCategory(item)">{{item}}</li>
+    <li (click)="selectCategory(item)">{{item | titlecase}}</li>
   </ul>
 </div>
 

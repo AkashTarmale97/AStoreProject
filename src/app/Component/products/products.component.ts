@@ -26,7 +26,7 @@ export class ProductsComponent implements OnInit {
 
   ngOnInit(): void {
     // Load products from db.json
-    this.http.get<any[]>("http://localhost:3000/products").subscribe(data => {
+    this.http.get<any[]>("http://localhost:5001/products").subscribe(data => {
       this.products = data;
       this.filteredProducts = [...this.products];
     });
